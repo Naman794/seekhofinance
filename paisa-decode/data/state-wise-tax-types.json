@@ -1,0 +1,27 @@
+[
+  {
+    "type": "Petrol and diesel VAT",
+    "controlledBy": "State Government",
+    "whyItVaries": "VAT rates and additional cesses differ."
+  },
+  {
+    "type": "Alcohol excise",
+    "controlledBy": "State Government",
+    "whyItVaries": "Alcohol is outside GST and states rely on excise revenue."
+  },
+  {
+    "type": "Stamp duty",
+    "controlledBy": "State Government",
+    "whyItVaries": "States set property registration duty and concessions."
+  },
+  {
+    "type": "Road tax",
+    "controlledBy": "State Government",
+    "whyItVaries": "Vehicle category, fuel type and state slabs differ."
+  },
+  {
+    "type": "Property tax",
+    "controlledBy": "Local Body",
+    "whyItVaries": "Municipal valuation methods and rates differ."
+  }
+]

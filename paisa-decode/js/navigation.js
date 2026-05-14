@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const b=document.querySelector("[data-mobile-menu-button]"),m=document.querySelector("[data-mobile-menu]");if(b&&m)b.addEventListener("click",()=>{const o=m.classList.toggle("hidden")===false;b.setAttribute("aria-expanded",String(o))});if(window.lucide)window.lucide.createIcons()});

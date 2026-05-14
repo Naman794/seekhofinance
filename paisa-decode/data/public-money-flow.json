@@ -1,0 +1,37 @@
+[
+  {
+    "id": "tax-collection",
+    "title": "Taxes are collected",
+    "explanation": "Centre, states and local bodies collect taxes such as income tax, GST, excise, stamp duty and property tax."
+  },
+  {
+    "id": "divisible-pool",
+    "title": "Some central taxes enter the divisible pool",
+    "explanation": "A share of central taxes is set aside for states based on Finance Commission recommendations."
+  },
+  {
+    "id": "state-share",
+    "title": "States receive tax share and grants",
+    "explanation": "The Centre transfers tax devolution and grants. States also collect their own revenue."
+  },
+  {
+    "id": "state-budget",
+    "title": "State budget allocates money",
+    "explanation": "The state budget assigns money department-wise for education, health, roads, police and welfare."
+  },
+  {
+    "id": "department-release",
+    "title": "Departments release funds",
+    "explanation": "Departments send money to schemes, districts, agencies or project authorities."
+  },
+  {
+    "id": "implementation",
+    "title": "Agencies spend the money",
+    "explanation": "District offices, contractors, schools, hospitals or beneficiaries receive and use funds."
+  },
+  {
+    "id": "audit",
+    "title": "Accounts and audits check usage",
+    "explanation": "Treasury data, utilisation certificates, accounts and CAG reports help verify what happened."
+  }
+]

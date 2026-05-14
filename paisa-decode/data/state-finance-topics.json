@@ -1,0 +1,239 @@
+[
+  {
+    "id": "how-indian-states-work",
+    "title": "How Indian States Work",
+    "category": "State Finance & Public Money",
+    "difficulty": "Beginner",
+    "readingTime": "7 min",
+    "description": "Decode how state governments raise, receive and spend public money.",
+    "url": "pages/state-finance/how-indian-states-work.html",
+    "tags": [
+      "how",
+      "indian",
+      "states",
+      "work",
+      "state-finance",
+      "state finance & public money"
+    ]
+  },
+  {
+    "id": "centre-vs-state-powers",
+    "title": "Centre vs State Powers",
+    "category": "State Finance & Public Money",
+    "difficulty": "Intermediate",
+    "readingTime": "8 min",
+    "description": "Decode how state governments raise, receive and spend public money.",
+    "url": "pages/state-finance/centre-vs-state-powers.html",
+    "tags": [
+      "centre",
+      "vs",
+      "state",
+      "powers",
+      "state-finance",
+      "state finance & public money"
+    ]
+  },
+  {
+    "id": "how-states-earn-money",
+    "title": "How States Earn Money",
+    "category": "State Finance & Public Money",
+    "difficulty": "Beginner",
+    "readingTime": "5 min",
+    "description": "Decode how state governments raise, receive and spend public money.",
+    "url": "pages/state-finance/how-states-earn-money.html",
+    "tags": [
+      "how",
+      "states",
+      "earn",
+      "money",
+      "state-finance",
+      "state finance & public money"
+    ]
+  },
+  {
+    "id": "how-states-spend-money",
+    "title": "How States Spend Money",
+    "category": "State Finance & Public Money",
+    "difficulty": "Beginner",
+    "readingTime": "6 min",
+    "description": "Decode how state governments raise, receive and spend public money.",
+    "url": "pages/state-finance/how-states-spend-money.html",
+    "tags": [
+      "how",
+      "states",
+      "spend",
+      "money",
+      "state-finance",
+      "state finance & public money"
+    ]
+  },
+  {
+    "id": "state-wise-taxes-costs",
+    "title": "State-wise Taxes and Costs",
+    "category": "State Finance & Public Money",
+    "difficulty": "Beginner",
+    "readingTime": "7 min",
+    "description": "Decode how state governments raise, receive and spend public money.",
+    "url": "pages/state-finance/state-wise-taxes-costs.html",
+    "tags": [
+      "state-wise",
+      "taxes",
+      "and",
+      "costs",
+      "state-finance",
+      "state finance & public money"
+    ]
+  },
+  {
+    "id": "state-gst-explained",
+    "title": "State GST Explained",
+    "category": "State Finance & Public Money",
+    "difficulty": "Beginner",
+    "readingTime": "8 min",
+    "description": "Understand India's goods and services tax using simple invoices and business examples.",
+    "url": "pages/state-finance/state-gst-explained.html",
+    "tags": [
+      "state",
+      "gst",
+      "explained",
+      "state-finance",
+      "state finance & public money"
+    ]
+  },
+  {
+    "id": "state-excise-stamp-duty-road-tax",
+    "title": "State Excise, Stamp Duty and Road Tax",
+    "category": "State Finance & Public Money",
+    "difficulty": "Intermediate",
+    "readingTime": "5 min",
+    "description": "Decode how state governments raise, receive and spend public money.",
+    "url": "pages/state-finance/state-excise-stamp-duty-road-tax.html",
+    "tags": [
+      "state",
+      "excise",
+      "stamp",
+      "duty",
+      "and",
+      "road",
+      "tax",
+      "state-finance",
+      "state finance & public money"
+    ]
+  },
+  {
+    "id": "how-money-is-allotted-to-states",
+    "title": "How Money Is Allotted to States",
+    "category": "State Finance & Public Money",
+    "difficulty": "Beginner",
+    "readingTime": "6 min",
+    "description": "Decode how state governments raise, receive and spend public money.",
+    "url": "pages/state-finance/how-money-is-allotted-to-states.html",
+    "tags": [
+      "how",
+      "money",
+      "is",
+      "allotted",
+      "to",
+      "states",
+      "state-finance",
+      "state finance & public money"
+    ]
+  },
+  {
+    "id": "finance-commission-explained",
+    "title": "Finance Commission Explained",
+    "category": "State Finance & Public Money",
+    "difficulty": "Beginner",
+    "readingTime": "7 min",
+    "description": "A beginner-friendly guide to finance commission explained in the Indian financial system.",
+    "url": "pages/state-finance/finance-commission-explained.html",
+    "tags": [
+      "finance",
+      "commission",
+      "explained",
+      "state-finance",
+      "state finance & public money"
+    ]
+  },
+  {
+    "id": "state-budget-explained",
+    "title": "State Budget Explained",
+    "category": "State Finance & Public Money",
+    "difficulty": "Beginner",
+    "readingTime": "8 min",
+    "description": "Decode how state governments raise, receive and spend public money.",
+    "url": "pages/state-finance/state-budget-explained.html",
+    "tags": [
+      "state",
+      "budget",
+      "explained",
+      "state-finance",
+      "state finance & public money"
+    ]
+  },
+  {
+    "id": "municipal-finance",
+    "title": "Municipal Finance",
+    "category": "State Finance & Public Money",
+    "difficulty": "Beginner",
+    "readingTime": "5 min",
+    "description": "A beginner-friendly guide to municipal finance in the Indian financial system.",
+    "url": "pages/state-finance/municipal-finance.html",
+    "tags": [
+      "municipal",
+      "finance",
+      "state-finance",
+      "state finance & public money"
+    ]
+  },
+  {
+    "id": "panchayat-finance",
+    "title": "Panchayat Finance",
+    "category": "State Finance & Public Money",
+    "difficulty": "Intermediate",
+    "readingTime": "6 min",
+    "description": "A beginner-friendly guide to panchayat finance in the Indian financial system.",
+    "url": "pages/state-finance/panchayat-finance.html",
+    "tags": [
+      "panchayat",
+      "finance",
+      "state-finance",
+      "state finance & public money"
+    ]
+  },
+  {
+    "id": "how-public-spending-is-tracked",
+    "title": "How Public Spending Is Tracked",
+    "category": "State Finance & Public Money",
+    "difficulty": "Beginner",
+    "readingTime": "7 min",
+    "description": "A beginner-friendly guide to how public spending is tracked in the Indian financial system.",
+    "url": "pages/state-finance/how-public-spending-is-tracked.html",
+    "tags": [
+      "how",
+      "public",
+      "spending",
+      "is",
+      "tracked",
+      "state-finance",
+      "state finance & public money"
+    ]
+  },
+  {
+    "id": "government-websites-to-check",
+    "title": "Government Websites to Check",
+    "category": "State Finance & Public Money",
+    "difficulty": "Beginner",
+    "readingTime": "8 min",
+    "description": "A beginner-friendly guide to government websites to check in the Indian financial system.",
+    "url": "pages/state-finance/government-websites-to-check.html",
+    "tags": [
+      "government",
+      "websites",
+      "to",
+      "check",
+      "state-finance",
+      "state finance & public money"
+    ]
+  }
+]

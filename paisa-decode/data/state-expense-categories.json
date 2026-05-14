@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Education",
+    "description": "Schools, teachers, scholarships, colleges and skill programmes."
+  },
+  {
+    "name": "Health",
+    "description": "Hospitals, medicines, public health workers and insurance schemes."
+  },
+  {
+    "name": "Police",
+    "description": "Police stations, salaries, vehicles, training and law-and-order systems."
+  },
+  {
+    "name": "Agriculture",
+    "description": "Irrigation, crop support, subsidies, markets and rural services."
+  },
+  {
+    "name": "Rural development",
+    "description": "Village roads, housing, livelihood schemes and local works."
+  },
+  {
+    "name": "Urban development",
+    "description": "City roads, drainage, buses, housing and municipal support."
+  },
+  {
+    "name": "Roads and infrastructure",
+    "description": "State highways, bridges, buildings and capital projects."
+  },
+  {
+    "name": "Power subsidies",
+    "description": "Support for farmers, households or distribution companies."
+  },
+  {
+    "name": "Welfare schemes",
+    "description": "Pensions, cash transfers, food support and targeted assistance."
+  },
+  {
+    "name": "Salaries",
+    "description": "Pay for teachers, doctors, police and other government employees."
+  },
+  {
+    "name": "Pensions",
+    "description": "Retirement payments to former government employees."
+  },
+  {
+    "name": "Interest payments",
+    "description": "Interest on past borrowing, which reduces space for new spending."
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "note": "Starter educational data. Verify current rates, surcharge, cess and deductions from the Income Tax Department before filing.",
+  "currency": "INR",
+  "sampleNewRegimeSlabs": [
+    {
+      "upto": 300000,
+      "rate": 0
+    },
+    {
+      "from": 300001,
+      "upto": 700000,
+      "rate": 5
+    },
+    {
+      "from": 700001,
+      "upto": 1000000,
+      "rate": 10
+    },
+    {
+      "from": 1000001,
+      "upto": 1200000,
+      "rate": 15
+    },
+    {
+      "from": 1200001,
+      "upto": 1500000,
+      "rate": 20
+    },
+    {
+      "from": 1500001,
+      "rate": 30
+    }
+  ]
+}

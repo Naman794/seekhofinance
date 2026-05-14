@@ -1,0 +1,50 @@
+[
+  {
+    "name": "State GST",
+    "description": "The state's part of GST on sales within the state."
+  },
+  {
+    "name": "Excise on alcohol",
+    "description": "A major state-controlled tax because alcohol is outside GST."
+  },
+  {
+    "name": "Stamp duty and registration",
+    "description": "Paid during property sale, lease and other legal registration."
+  },
+  {
+    "name": "Motor vehicle tax / road tax",
+    "description": "Collected on vehicle registration and renewals."
+  },
+  {
+    "name": "Electricity duty",
+    "description": "Duty added to electricity bills in many states."
+  },
+  {
+    "name": "Land revenue",
+    "description": "Charges linked to land records and land use."
+  },
+  {
+    "name": "Mining royalties",
+    "description": "Payments for extracting minerals from state land."
+  },
+  {
+    "name": "Fees and fines",
+    "description": "Licence fees, court fees, penalties and service charges."
+  },
+  {
+    "name": "User charges",
+    "description": "Charges for water, transport, hospitals or other public services."
+  },
+  {
+    "name": "Share in central taxes",
+    "description": "State's recommended share from the divisible pool."
+  },
+  {
+    "name": "Grants from Centre",
+    "description": "Scheme grants, finance commission grants and special assistance."
+  },
+  {
+    "name": "Borrowings",
+    "description": "Loans and bonds used to fund deficits and capital projects."
+  }
+]

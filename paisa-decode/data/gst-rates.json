@@ -1,0 +1,33 @@
+[
+  {
+    "rate": 0,
+    "examples": [
+      "fresh vegetables",
+      "basic unpacked food items"
+    ]
+  },
+  {
+    "rate": 5,
+    "examples": [
+      "some household essentials"
+    ]
+  },
+  {
+    "rate": 12,
+    "examples": [
+      "selected processed foods"
+    ]
+  },
+  {
+    "rate": 18,
+    "examples": [
+      "many services and consumer goods"
+    ]
+  },
+  {
+    "rate": 28,
+    "examples": [
+      "luxury and sin-category goods"
+    ]
+  }
+]

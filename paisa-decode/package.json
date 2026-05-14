@@ -1,0 +1,13 @@
+{
+  "name": "paisa-decode",
+  "version": "1.0.0",
+  "description": "A static beginner-friendly Indian finance education website.",
+  "private": true,
+  "scripts": {
+    "dev": "tailwindcss -i ./css/input.css -o ./css/output.css --watch",
+    "build": "tailwindcss -i ./css/input.css -o ./css/output.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

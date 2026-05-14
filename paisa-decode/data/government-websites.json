@@ -1,0 +1,62 @@
+[
+  {
+    "name": "India Budget",
+    "category": "Union Budget",
+    "url": "https://www.indiabudget.gov.in/",
+    "useFor": "Union Budget documents, receipts, expenditure, fiscal deficit and ministry allocations."
+  },
+  {
+    "name": "GST Council",
+    "category": "GST Policy",
+    "url": "https://gstcouncil.gov.in/",
+    "useFor": "GST Council meetings, agenda, recommendations and major policy updates."
+  },
+  {
+    "name": "CBIC GST",
+    "category": "GST Rules",
+    "url": "https://cbic-gst.gov.in/",
+    "useFor": "GST rates, circulars, notifications, forms and implementation updates."
+  },
+  {
+    "name": "PFMS",
+    "category": "Fund Flow",
+    "url": "https://pfms.nic.in/",
+    "useFor": "Public fund flow, payments and scheme-level financial tracking where available."
+  },
+  {
+    "name": "CAG India",
+    "category": "Audit",
+    "url": "https://cag.gov.in/",
+    "useFor": "State finance audit reports, finance accounts, appropriation accounts and audit findings."
+  },
+  {
+    "name": "PRS India State Budgets",
+    "category": "Budget Analysis",
+    "url": "https://prsindia.org/budgets/states",
+    "useFor": "Simplified state budget analysis, comparisons and explainers."
+  },
+  {
+    "name": "RBI",
+    "category": "Banking and Macro",
+    "url": "https://www.rbi.org.in/",
+    "useFor": "State finances, economy, banking, monetary policy and financial stability reports."
+  },
+  {
+    "name": "MoSPI",
+    "category": "Statistics",
+    "url": "https://www.mospi.gov.in/",
+    "useFor": "National accounts, inflation, industrial output and official statistical releases."
+  },
+  {
+    "name": "State Finance Department Websites",
+    "category": "State Budgets",
+    "url": "https://www.indiabudget.gov.in/links.php",
+    "useFor": "Individual state budget documents, demands for grants and finance statements."
+  },
+  {
+    "name": "State Treasury Websites",
+    "category": "Treasury",
+    "url": "https://pfms.nic.in/",
+    "useFor": "State-level payment and treasury data where a state publishes it online."
+  }
+]

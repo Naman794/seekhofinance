@@ -1,0 +1,32 @@
+[
+  {
+    "page": "gst-explained",
+    "question": "If a shop sells within the same state, GST is usually split into which two parts?",
+    "options": [
+      "CGST and SGST",
+      "Customs and Income Tax",
+      "Excise and Road Tax"
+    ],
+    "answer": 0
+  },
+  {
+    "page": "rbi",
+    "question": "Which institution acts as India's central bank?",
+    "options": [
+      "RBI",
+      "SEBI",
+      "GST Council"
+    ],
+    "answer": 0
+  },
+  {
+    "page": "inflation",
+    "question": "Inflation mainly means:",
+    "options": [
+      "Prices generally rise",
+      "Taxes disappear",
+      "Banks stop lending"
+    ],
+    "answer": 0
+  }
+]
